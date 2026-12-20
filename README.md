@@ -1,5 +1,8 @@
 # BROKEMON
 
+inspiration
+https://www.youtube.com/shorts/goZ3Zu6sb9g
+
 Brokémon, an instant hood classic. A standalone Pokemon-style game built with React, TypeScript, and Vite.
 
 ## Features
